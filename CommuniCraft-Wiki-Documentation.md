@@ -530,3 +530,15 @@ This endpoint allows users to retrieve current weather information.
 
 **Response:**
 The response will contain current weather information, including temperature, humidity, wind speed, etc.
+
+### ### Technologies Used and Motivation:
+
+**## Node.js:** Chosen for its lightweight and efficient runtime environment, ideal for building scalable network applications.
+
+**## Express.js:** Selected as the web application framework for Node.js due to its simplicity and flexibility in building RESTful APIs.
+
+**## MongoDB:** Utilized as the NoSQL database for storing application data, providing flexibility and scalability for handling large volumes of craft projects, user profiles, and collaboration data.
+
+**## Postman:** Used as the API development tool for testing and documenting API endpoints, ensuring the reliability and functionality of the CommuniCraft API.
+
+**## Git:** Employed as the version control system for collaborative development, allowing for efficient code management and collaboration among team members.
