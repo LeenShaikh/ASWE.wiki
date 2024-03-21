@@ -1,1 +1,0 @@
-### Welcome to the CommuniCraft wiki documentation. This comprehensive guide will help you navigate through the features, APIs, and collections of CommuniCraft, an online platform dedicated to fostering collaborative craftsmanship within a vibrant community of craft enthusiasts and artisans.
