@@ -1,0 +1,1 @@
+CommuniCraft is an online platform designed to connect craft enthusiasts and artisans, providing them with the tools and resources necessary for collaborative craftsmanship. Users can share ideas, collaborate on projects, learn from each other, and showcase their creative endeavors.
