@@ -184,6 +184,349 @@ This endpoint allows for the deletion of a specific project from the system.
 **Response:**
 Upon successful deletion, the response will indicate that the project deleted successfully.
 
+## Resource Collection
+**Attributes**: Name, Quantity, Owner, Location.
+**Endpoints:**
+
+**1. Show All Resources**
+This endpoint retrieves a list of all resources available in the system.
+
+**URL:** http://localhost:5000/resources
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about all resources.
+
+**2. Show Specific Resource by ID**
+This endpoint retrieves information about a specific resource based on its unique identifier.
+
+**URL:** `http://localhost:5000/resources/{resource_id}` Replace `{resource_id}` with the unique identifier of the resource.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON object with details about the specified resource.
+
+**3. Show Resources by Location**
+This endpoint retrieves a list of resources located in the specified location.
+
+**URL: **`http://localhost:5000/resources/location/{location}` Replace `{location}` with the specific location to search for.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about resources in the specified location.
+
+**4. Show Resources by Name**
+This endpoint retrieves a list of resources with the specified name.
+
+**URL:** `http://localhost:5000/resources/name/{name}` Replace `{name}` with the specific name of the resource to search for.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about resources with the specified name.
+
+**5. Update Resource**
+This endpoint allows for updating the details of a specific resource.
+
+**URL:** `http://localhost:5000/resources/{resource_id}` Replace `{resource_id}` with the unique identifier of the resource to be updated.
+
+**Request Method:** PUT
+
+**Request Body:**
+Include the updated details of the resource in the request body.
+`{`
+  `"Quantity": 100`
+`}`
+
+**Response:**
+Upon successful update, the response will indicate that the resource updated successfully.
+
+**6. Add Resource**
+This endpoint enables users to add a new resource to the system.
+
+**URL:** `http://localhost:5000/resources`
+
+**Request Method:** POST
+
+**Request Body:**
+`{`
+  `"Name": "Wood",`
+  `"Quantity": 50,`
+  `"Owner": "65e2fd0ba5e192102c1ab237",`
+  `"Location": "Craft Room"`
+`}`
+
+**Response:**
+Upon successful addition, the response will indicate that the resource added successfully.
+
+**7. Delete Resource**
+This endpoint allows for the deletion of a specific resource from the system.
+
+**URL:** `http://localhost:5000/resources/{resource_id}` Replace `{resource_id}` with the unique identifier of the resource to be deleted.
+
+**Request Method:** DELETE
+
+**Response:**
+Upon successful deletion, the response will indicate that the resource deleted successfully.
 
 
+## ShowCase Collection
+**Attributes**:Project ID, User ID, Images, Description, Date Created.
+**Endpoints**:
 
+**1. Show All ShowCases**
+This endpoint retrieves a list of all showcases available in the system.
+
+**URL:** `http://localhost:5000/showCase/showCases`
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about all showcases.
+
+**2. Show Specific ShowCase by ID**
+This endpoint retrieves information about a specific showcase based on its unique identifier.
+
+**URL:** `http://localhost:5000/showCase/{showcase_id}` Replace `{showcase_id}` with the unique identifier of the showcase.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON object with details about the specified showcase.
+
+**3. Show ShowCases for Specific User**
+This endpoint retrieves a list of showcases created by a specific user.
+
+**URL:** `http://localhost:5000/showCase/user/{user_id}` Replace {user_id} with the unique identifier of the user.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about showcases created by the specified user.
+
+**4. Update Showcase**
+This endpoint allows for updating the details of a specific showcase.
+
+**URL:** `http://localhost:5000/showCase/update/{showcase_id}` Replace `{showcase_id}` with the unique identifier of the showcase to be updated.
+
+**Request Method:** PUT
+
+**Request Body:**
+Include the updated details of the showcase in the request body.
+
+**Response:**
+Upon successful update, the response will indicate the success status.
+
+**5. Add Showcase**
+This endpoint enables users to add a new showcase to the system.
+
+**URL:** `http://localhost:5000/showCase/add`
+
+**Request Method:** POST
+
+**Request Body:**
+`{`
+  `"projId": "65f4c1a28d9c5d90d3dc4bc6",`
+  `"userId": "65e2f6d8a5e192102c1ab220",`
+  `"Description": "ddjjdpqjdweij",`
+  `"Images": ""`
+`}`
+
+**Response:**
+Upon successful addition, the response will indicate that the showcase added successfully.
+
+**6. Delete Showcase**
+This endpoint allows for the deletion of a specific showcase from the system.
+
+**URL:** `http://localhost:5000/showCase/{showcase_id}` Replace `{showcase_id}` with the unique identifier of the showcase to be deleted.
+
+**Request Method:** DELETE
+
+**Response:**
+Upon successful deletion, the response will indicate that showcase deleted successfully.
+
+## Task Collection
+**Attributes**: Collaboration ID, User ID, Description, Deadline, Status.
+**Endpoints**
+
+**1. Show Specific Task**
+This endpoint retrieves information about a specific task based on its unique identifier.
+
+**URL:** `http://localhost:5000/tasks/{task_id}` Replace `{task_id}` with the unique identifier of the task.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON object with details about the specified task.
+
+**2. Show All Tasks**
+This endpoint retrieves a list of all tasks available in the system.
+
+**URL:** http://localhost:5000/tasks
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about all tasks.
+
+**3. Show All Tasks in the Same Collaboration**
+This endpoint retrieves a list of tasks that belong to the same collaboration.
+
+**URL:** `http://localhost:5000/tasks/by-collaboration/{collaboration_id}` Replace **{collaboration_id}** with the specific collaboration ID to search for.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about tasks in the specified collaboration.
+
+**4. Show Task Status**
+This endpoint retrieves the status of a specific task.
+
+**URL:** `http://localhost:5000/tasks/status/{task_id}` Replace `{task_id}` with the unique identifier of the task.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain the status of the specified task.
+
+**5. Add Task**
+This endpoint enables users to add a new task to the system.
+
+**URL:** `http://localhost:5000/tasks/add`
+
+**Request Method:** POST
+
+**Request Body:**
+`{`
+  `"Collaboration_ID": "65e2f830a5e192102c1ab226",`
+  `"User_ID": "65e2fd0ba5e192102c1ab237",`
+  `"Description": "Assemble wooden parts into table frame",`
+  `"Deadline": "2024-03-09",`
+  `"Status": "complete"`
+`}`
+
+**Response:**
+Upon successful addition, the response will indicate the success status.
+
+**6. Delete Task**
+This endpoint allows for the deletion of a specific task from the system.
+
+**URL:** `http://localhost:5000/tasks/{task_id}` Replace `{task_id}` with the unique identifier of the task to be deleted.
+
+**Request Method:** DELETE
+
+**Response:**
+Upon successful deletion, the response will indicate the success status.
+
+**7. Update Task**
+This endpoint allows for updating the details of a specific task.
+
+**URL:** `http://localhost:5000/tasks/update/{task_id}` Replace `{task_id}` with the unique identifier of the task to be updated.
+
+**Request Method:** PUT
+
+**Request Body:**
+Include the updated details of the task in the request body.
+
+**Response:**
+Upon successful update, the response will indicate the success status.
+
+## Collaboration Collection
+**Attributes:** Project ID, Status.
+**Endpoints:**
+
+**1. Show All Collaborations**
+This endpoint retrieves a list of all collaborations available in the system.
+
+**URL:** `http://localhost:5000/collaborations`
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about all collaborations.
+
+**2. Show Specific Collaboration**
+This endpoint retrieves information about a specific collaboration based on its unique identifier.
+
+**URL:** `http://localhost:5000/collaborations/{collaboration_id}` Replace `{collaboration_id}` with the unique identifier of the collaboration.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON object with details about the specified collaboration.
+
+**3. Show Collaborations by Status**
+This endpoint retrieves a list of collaborations with the specified status.
+
+**URL:** `http://localhost:5000/collaborations/status/{status}` Replace `{status}` with the specific status to search for.
+
+**Request Method:** GET
+
+**Response:**
+The response will contain a JSON array with information about collaborations with the specified status.
+
+**4. Check if the Collaboration is Complete**
+This endpoint checks if the collaboration with the specified ID is complete.
+
+**URL:** `http://localhost:5000/collaborations/checkComplete/{collaboration_id}` Replace `{collaboration_id}` with the unique identifier of the collaboration.
+
+**Request Method:** GET
+
+**Response:**
+The response will indicate whether the collaboration is complete or not.
+
+**5. Update Collaboration**
+This endpoint allows for updating the details of a specific collaboration.
+
+**URL:** `http://localhost:5000/collaborations/{collaboration_id}` Replace `{collaboration_id}` with the unique identifier of the collaboration to be updated.
+
+**Request Method:** PUT
+
+**Request Body:**
+Include the updated details of the collaboration in the request body.
+
+**Response:**
+Upon successful update, the response will indicate the success status.
+
+**6. Add Collaboration**
+This endpoint enables users to add a new collaboration to the system.
+
+**URL:** `http://localhost:5000/collaborations`
+
+**Request Method:** POST
+
+**Request Body:**
+`{`
+  `"Project_ID": "65e2f796a5e192102c1ab223",`
+  `"Status": "Ongoing"`
+`}`
+
+**Response:**
+Upon successful addition, the response will indicate the success status.
+
+**7. Delete Collaboration**
+This endpoint allows for the deletion of a specific collaboration from the system.
+
+**URL:** `http://localhost:5000/collaborations/{collaboration_id}` Replace `{collaboration_id}` with the unique identifier of the collaboration to be deleted.
+
+**Request Method:** DELETE
+
+**Response:**
+Upon successful deletion, the response will indicate the success status.
+
+### ### External API: Weather
+**Description:**
+This endpoint allows users to retrieve current weather information.
+**Endpoint:**
+
+**1.Get Current Weather**
+
+**URL:** `http://localhost:5000/weather/current`
+
+**Request Method:** GET
+
+**Response:**
+The response will contain current weather information, including temperature, humidity, wind speed, etc.
